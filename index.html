@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faktorisasi Polinomial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Faktorisasi Polinomial</h1>
+    <h3>Kelompok 5 - Metode Numerik</h3>
+
+    <label>Derajat Polinomial</label>
+    <select id="orde" onchange="ubahOrde()">
+        <option value="2">Orde 2</option>
+        <option value="3">Orde 3</option>
+    </select>
+
+    <label>Koefisien a</label>
+    <input type="number" id="a">
+
+    <label>Koefisien b</label>
+    <input type="number" id="b">
+
+    <label>Koefisien c</label>
+    <input type="number" id="c">
+
+    <div id="inputD" style="display:none;">
+        <label>Koefisien d</label>
+        <input type="number" id="d">
+    </div>
+
+    <button onclick="hitung()">Hitung</button>
+
+    <div id="hasil"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
